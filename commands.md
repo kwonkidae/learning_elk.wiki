@@ -1,8 +1,11 @@
+```
 DELETE /questions
-
+```
+```
 POST /questions/_close
 POST /questions/_open
-
+```
+```
 GET /_cat/count/questions
 
 GET /questions/_doc/563305ccc19e60483a8f06bf
@@ -18,7 +21,8 @@ GET /questions/_search
 }
 
 GET /questions/_mapping
-
+```
+```
 PUT /questions
 {
   "settings": {
@@ -38,12 +42,15 @@ PUT /questions
     }
   }
 }
+```
 
+```
 GET /questions/_count
 {
   
 }
-
+```
+```
 PUT /questions/_mappings
 {
   "properties": {
@@ -79,16 +86,18 @@ PUT /questions/_mappings
     }
   }
 }
-
+```
+```
 GET /questions/_search
 {
   
 }
-
-
+```
+```
 PUT /questions/_settings
 {
     "index" : {
         "refresh_interval" : "-1"
     }
 }
+```
